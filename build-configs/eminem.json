@@ -4,10 +4,10 @@
  "category": "Hip-Hop & R&B",
  "size": 64,
  "regions": [
-  "Region 1 (Top Left)",
-  "Region 3 (Bottom Left)",
-  "Region 2 (Top Right)",
-  "Region 4 (Bottom Right)"
+  "Region 1",
+  "Region 3",
+  "Region 2",
+  "Region 4"
  ],
  "slogan": "Every song's got a fan. Only one wears the crown.",
  "_placeholder": "Generic labels pending real names. regions[] is indexed by DOM SLOT (0=top-left, 1=bottom-left, 2=top-right, 3=bottom-right), NOT reading order -- that is why the labels read 1,3,2,4 here. Keep that if relabelling.",
@@ -26,11 +26,11 @@
   "Till I Collapse",
   "Rap God",
   "Not Afraid",
-  "Forever",
   "Superman",
   "The Monster",
   "Like Toy Soldiers",
   "Godzilla",
+  "Houdini",
   "Guilty Conscience",
   "Kill You",
   "Just Lose It",
@@ -43,37 +43,37 @@
   "We Made You",
   "I Need A Doctor",
   "Shake That",
-  "Airplanes, Pt. II",
   "Criminal",
   "Role Model",
+  "River",
   "Space Bound",
   "No Love",
   "Berzerk",
+  "Survival",
   "Venom",
   "Killshot",
-  "Drop The World",
   "The Ringer",
-  "River",
+  "Never Enough",
   "Lucky You",
-  "Houdini",
-  "Homicide",
+  "Hailie's Song",
+  "Déjà Vu",
   "'97 Bonnie & Clyde",
   "Kim",
+  "Soldier",
   "My Dad's Gone Crazy",
   "Bitch Please II",
+  "Fall",
   "Square Dance",
   "Cinderella Man",
+  "Not Alike",
   "Renegade",
-  "What's The Difference",
-  "Patiently Waiting",
   "Just Don't Give A Fuck",
   "Rock Bottom",
   "Drug Ballad",
+  "Darkness",
   "Brain Damage",
   "Marshall Mathers",
-  "No Favors",
   "8 Mile",
-  "Roman's Revenge",
   "Mosh",
   "Headlights"
  ],
@@ -99,263 +99,264 @@
  "_no_live_data_reason": "Not yet in songdb.json -- liveRank synthetic. Drop flag when real setlist data lands.",
  "stream_data": {
   "Lose Yourself": {
-   "total": 2952383866,
-   "daily": 745377
+   "total": 3106123115,
+   "daily": 971680
   },
   "The Real Slim Shady": {
-   "total": 2503831744,
-   "daily": 646678
+   "total": 2625400114,
+   "daily": 736518
   },
   "Stan": {
-   "total": 1513039009,
-   "daily": 386527
+   "total": 1594035455,
+   "daily": 558623
   },
   "The Way I Am": {
-   "total": 551332969,
-   "daily": 132390
+   "total": 579315184,
+   "daily": 181989
   },
   "Without Me": {
-   "total": 3147102362,
-   "daily": 999354
+   "total": 3336722147,
+   "daily": 1113045
   },
   "Love The Way You Lie": {
-   "total": 2286202466,
-   "daily": 924063
+   "total": 2468953834,
+   "daily": 1146869
   },
   "My Name Is": {
-   "total": 771909631,
-   "daily": 143510
+   "total": 799307917,
+   "daily": 167427
   },
   "Forgot About Dre": {
-   "total": 1089412767,
-   "daily": 297213
+   "total": 1137172268,
+   "daily": 288864
   },
   "Mockingbird": {
-   "total": 2531787326,
-   "daily": 780134
+   "total": 2676637140,
+   "daily": 901591
   },
   "Sing For The Moment": {
-   "total": 717299925,
-   "daily": 201895
+   "total": 758723850,
+   "daily": 278935
   },
   "Cleanin' Out My Closet": {
-   "total": 541578234,
-   "daily": 123107
+   "total": 568553571,
+   "daily": 169387
   },
   "Till I Collapse": {
-   "total": 2531464914,
-   "daily": 534394
+   "total": 2643074185,
+   "daily": 683670
   },
   "Rap God": {
-   "total": 1287824188,
-   "daily": 176261
+   "total": 1323389974,
+   "daily": 218006
   },
   "Not Afraid": {
-   "total": 1329608556,
-   "daily": 292605
-  },
-  "Forever": {
-   "total": 787526605,
-   "daily": 210912
+   "total": 1389620924,
+   "daily": 359429
   },
   "Superman": {
-   "total": 1401090738,
-   "daily": 461820
+   "total": 1495131043,
+   "daily": 572281
   },
   "The Monster": {
-   "total": 1456433668,
-   "daily": 480650
+   "total": 1562954039,
+   "daily": 653380
   },
   "Like Toy Soldiers": {
-   "total": 388537276,
-   "daily": 67044
+   "total": 402662107,
+   "daily": 87966
   },
   "Godzilla": {
-   "total": 1912366501,
-   "daily": 350000
-  },
-  "Guilty Conscience": {
-   "total": 215466031,
-   "daily": 26765
-  },
-  "Kill You": {
-   "total": 335863879,
-   "daily": 80360
-  },
-  "Just Lose It": {
-   "total": 362572721,
-   "daily": 84896
-  },
-  "When I'm Gone": {
-   "total": 601774716,
-   "daily": 97459
-  },
-  "Business": {
-   "total": 285899661,
-   "daily": 89970
-  },
-  "Beautiful": {
-   "total": 435177980,
-   "daily": 95029
-  },
-  "Ass Like That": {
-   "total": 299977305,
-   "daily": 69454
-  },
-  "White America": {
-   "total": 206517070,
-   "daily": 38816
-  },
-  "Crack A Bottle": {
-   "total": 369189072,
-   "daily": 68280
-  },
-  "We Made You": {
-   "total": 176405828,
-   "daily": 27535
-  },
-  "I Need A Doctor": {
-   "total": 408440967,
-   "daily": 81892
-  },
-  "Shake That": {
-   "total": 718247052,
-   "daily": 206308
-  },
-  "Airplanes, Pt. II": {
-   "total": 164791217,
-   "daily": 55300
-  },
-  "Criminal": {
-   "total": 116139083,
-   "daily": 22703
-  },
-  "Role Model": {
-   "total": 209996133,
-   "daily": 45794
-  },
-  "Space Bound": {
-   "total": 379516175,
-   "daily": 70129
-  },
-  "No Love": {
-   "total": 419736438,
-   "daily": 93343
-  },
-  "Berzerk": {
-   "total": 357080024,
-   "daily": 36416
-  },
-  "Venom": {
-   "total": 961392783,
-   "daily": 133888
-  },
-  "Killshot": {
-   "total": 501788424,
-   "daily": 68484
-  },
-  "Drop The World": {
-   "total": 307082444,
-   "daily": 73530
-  },
-  "The Ringer": {
-   "total": 350580738,
-   "daily": 21129
-  },
-  "River": {
-   "total": 948296163,
-   "daily": 104137
-  },
-  "Lucky You": {
-   "total": 800538002,
-   "daily": 73554
+   "total": 1977783756,
+   "daily": 385149
   },
   "Houdini": {
-   "total": 780254951,
-   "daily": 239680
+   "total": 824733298,
+   "daily": 270972
   },
-  "Homicide": {
-   "total": 594980886,
-   "daily": 54242
+  "Guilty Conscience": {
+   "total": 226420858,
+   "daily": 33147
+  },
+  "Kill You": {
+   "total": 350134907,
+   "daily": 99723
+  },
+  "Just Lose It": {
+   "total": 379954626,
+   "daily": 101799
+  },
+  "When I'm Gone": {
+   "total": 622502930,
+   "daily": 139757
+  },
+  "Business": {
+   "total": 303937633,
+   "daily": 113426
+  },
+  "Beautiful": {
+   "total": 456424885,
+   "daily": 145044
+  },
+  "Ass Like That": {
+   "total": 314585849,
+   "daily": 91769
+  },
+  "White America": {
+   "total": 213892297,
+   "daily": 45846
+  },
+  "Crack A Bottle": {
+   "total": 383875521,
+   "daily": 85348
+  },
+  "We Made You": {
+   "total": 182175736,
+   "daily": 35399
+  },
+  "I Need A Doctor": {
+   "total": 423151198,
+   "daily": 95702
+  },
+  "Shake That": {
+   "total": 763127360,
+   "daily": 279806
+  },
+  "Criminal": {
+   "total": 120845624,
+   "daily": 32525
+  },
+  "Role Model": {
+   "total": 219512249,
+   "daily": 46989
+  },
+  "River": {
+   "total": 967127512,
+   "daily": 112840
+  },
+  "Space Bound": {
+   "total": 394298626,
+   "daily": 93738
+  },
+  "No Love": {
+   "total": 439360496,
+   "daily": 122928
+  },
+  "Berzerk": {
+   "total": 364390061,
+   "daily": 43486
+  },
+  "Survival": {
+   "total": 290463765,
+   "daily": 27145
+  },
+  "Venom": {
+   "total": 990821594,
+   "daily": 188820
+  },
+  "Killshot": {
+   "total": 515722185,
+   "daily": 87246
+  },
+  "The Ringer": {
+   "total": 355542347,
+   "daily": 30580
+  },
+  "Never Enough": {
+   "total": 247081888,
+   "daily": 89068
+  },
+  "Lucky You": {
+   "total": 815092508,
+   "daily": 84596
+  },
+  "Hailie's Song": {
+   "total": 179393682,
+   "daily": 51326
+  },
+  "Déjà Vu": {
+   "total": 94591690,
+   "daily": 44172
   },
   "'97 Bonnie & Clyde": {
-   "total": 44120881,
-   "daily": 7346
+   "total": 45618170,
+   "daily": 9640
   },
   "Kim": {
-   "total": 70361482,
-   "daily": 13200
+   "total": 72957814,
+   "daily": 16659
+  },
+  "Soldier": {
+   "total": 161818080,
+   "daily": 44035
   },
   "My Dad's Gone Crazy": {
-   "total": 114966686,
-   "daily": 28072
+   "total": 120245948,
+   "daily": 30179
   },
   "Bitch Please II": {
-   "total": 356729421,
-   "daily": 88745
+   "total": 375628049,
+   "daily": 132064
+  },
+  "Fall": {
+   "total": 290645253,
+   "daily": 30410
   },
   "Square Dance": {
-   "total": 101803126,
-   "daily": 27986
+   "total": 107473510,
+   "daily": 34183
   },
   "Cinderella Man": {
-   "total": 378861343,
-   "daily": 53072
+   "total": 390451951,
+   "daily": 69379
+  },
+  "Not Alike": {
+   "total": 250273644,
+   "daily": 23020
   },
   "Renegade": {
-   "total": 170122141,
-   "daily": 30934
-  },
-  "What's The Difference": {
-   "total": 595920589,
-   "daily": 193884
-  },
-  "Patiently Waiting": {
-   "total": 303104788,
-   "daily": 99054
+   "total": 177760520,
+   "daily": 44331
   },
   "Just Don't Give A Fuck": {
-   "total": 128597734,
-   "daily": 18034
+   "total": 132293784,
+   "daily": 22196
   },
   "Rock Bottom": {
-   "total": 82086714,
-   "daily": 13613
+   "total": 84781057,
+   "daily": 16552
   },
   "Drug Ballad": {
-   "total": 79009610,
-   "daily": 16598
+   "total": 82346449,
+   "daily": 20981
+  },
+  "Darkness": {
+   "total": 152201410,
+   "daily": 15978
   },
   "Brain Damage": {
-   "total": 77642715,
-   "daily": 12917
+   "total": 80261849,
+   "daily": 16913
   },
   "Marshall Mathers": {
-   "total": 95527856,
-   "daily": 18405
-  },
-  "No Favors": {
-   "total": 128783938,
-   "daily": 6668
+   "total": 99761094,
+   "daily": 27690
   },
   "8 Mile": {
-   "total": 99109792,
-   "daily": 41158
-  },
-  "Roman's Revenge": {
-   "total": 84090075,
-   "daily": 14466
+   "total": 109447922,
+   "daily": 83642
   },
   "Mosh": {
    "total": 41850015,
    "daily": 6637
   },
   "Headlights": {
-   "total": 172838908,
-   "daily": 16056
+   "total": 176106434,
+   "daily": 23942
   }
  },
- "_stream_source": "Master Grid 'Pop & Hip-Hop' staging tabs, col E/F. Authoritative -- preferred over songdb.json.",
+ "_stream_source": "kworb.net Spotify artist page, Last updated 2026/12/17, refreshed in full on 2026-12-18. Replaces the Master Grid snapshot, which had drifted about 5.5% low across the board (Lose Yourself read 2.95bn against kworb's 3.11bn). ONE EXCEPTION: 'Mosh' sits below the point where the kworb table could be read, so it keeps its Master Grid figure and is the one song here of an older vintage.",
  "tile_genre": "Hip-Hop · Detroit",
- "tile_blurb": "Slim Shady to the comeback — from \"Lose Yourself\" to \"Rap God.\""
+ "tile_blurb": "Slim Shady to the comeback — from \"Lose Yourself\" to \"Rap God.\"",
+ "_guest_rule": "Dec 2026: eight tracks cut because Eminem is the GUEST, not the lead - Forever (Drake), Airplanes Pt. II (B.o.B), Drop The World (Lil Wayne), Homicide (Logic), What's The Difference (Dr. Dre), Patiently Waiting (50 Cent), No Favors (Big Sean), Roman's Revenge (Nicki Minaj). Replaced 8-for-8 with Eminem-led tracks: Survival, Never Enough, Hailie's Song, Deja Vu, Soldier, Fall, Not Alike, Darkness. Rose KEPT three guest spots deliberately - Forgot About Dre, I Need A Doctor and Renegade - because they are Eminem-defining. Guilty Conscience is NOT a guest spot: it is his own track from The Slim Shady LP featuring Dr. Dre."
 }
